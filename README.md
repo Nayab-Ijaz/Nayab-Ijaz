@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Nayab 👋
 
-<!--
-**Nayab-Ijaz/Nayab-Ijaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Artificial Intelligence Student at SZABIST
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning Machine Learning and Data Science
+- 🤖 Interested in AI, Computer Vision and NLP
+- 🎯 Goal: Pursue a fully funded Master's in Data Science
+
+## 🛠 Skills
+
+- Python
+- SQL
+- C++
+- Git
+
+## 📚 Currently Working On
+
+- Building AI and Data Science projects
+
+## 📫 Connect With Me
+
+- LinkedIn: Coming Soon
+- Portfolio Website: Coming Soon
